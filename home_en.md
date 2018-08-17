@@ -23,29 +23,29 @@ Table of Contents
 
 # 1 README #
 
- Bibox exchange api illustration
+ Hayekex exchange api illustration
 
 ### 1.1 Official Website ###
 
-https://www.bibox.com/
+https://www.Hayekex.com/
 
 ### 1.2 api Online Test Path ###
 
-https://tapi.bibox.com
+https://tapi.Hayekex.com
 
 ### 1.3 api Online Path ###
 
-https://api.bibox.com
+https://api.Hayekex.com
 
 # 2 How To Make An API Request From A apikey？ #
 ### 2.1 Apply For apikey ###
 
-* Log in at https://www.bibox.com/ to operate
+* Log in at https://www.Hayekex.com/ to operate
 * The system generates key and secret, please keep it secretly
 
 ### 2.2 Set apikey ###
 
-* Log in at https://www.bibox.com/ to operate
+* Log in at https://www.Hayekex.com/ to operate
 * It is able to set permissions for each apikey
 
 ### 2.3 Use apikey ###
@@ -65,7 +65,7 @@ PARAMS:
 
 ```
 Direction：
-	apipath: api request path. Example：https://api.bibox.com/v1/user
+	apipath: api request path. Example：https://api.Hayekex.com/v1/user
 	cmds: requested api parameters information.
 		cmd: Requesting specific api path parameters，refer to the cmd list below
 		body: cmd corresponding parameters，refer to the cmd list below.
@@ -747,7 +747,7 @@ Return result：
 
 ```
 // Test connectivity
-GET https://api.bibox.com/v1/public?cmd=ping
+GET https://api.Hayekex.com/v1/public?cmd=ping
 Return result：
 {
     "result": {},

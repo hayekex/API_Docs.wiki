@@ -3,13 +3,13 @@
 限速策略：api请求 6次/秒。
 
 ### 申请apikey ###
-* 登陆 https://www.bibox.com/
+* 登陆 https://www.Hayekex.com/
 * 个人中心 -> API管理
 * 根据提示生成 key 和 secret，请秘密保存
 
 ### 设置apikey操作权限 ###
 
-* 登陆 https://www.bibox.com/
+* 登陆 https://www.Hayekex.com/
 * 个人中心 -> API管理 -> 编辑
 * 设置 apikey 权限
 
@@ -27,7 +27,7 @@ PARAMS:
 ```
 ```
 说明：
-	apipath: api请求路径。如：https://api.bibox.com/v1/user
+	apipath: api请求路径。如：https://api.Hayekex.com/v1/user
 	cmds: 请求的 api 参数信息
 		cmd: 请求具体的api路径参数，参考下面的 cmd 列表
 		body: cmd 对应的参数，参考下面的 cmd 列表
