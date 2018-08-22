@@ -28,7 +28,7 @@ POST API支持批量请求，参数规范如下。
 	cmds: api请求列表，支持批量请求（注意：必须是string类型）
         cmd: 某个请求api名称
 	body: 某个api请求具体参数
-        apikey: Hayekex官网申请的apikey
+        apikey: hayekex官网申请的apikey
         sign: 签名
 ```
 
